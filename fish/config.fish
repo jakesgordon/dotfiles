@@ -67,8 +67,16 @@ if status is-interactive
   abbr rr        'cd ~/rubric'
   abbr ss        'cd ~/iks/scribble-server'
   abbr tt        'cd ~/iks/terminology'
-  abbr cq        'cd ~/cirtiq'
   abbr dl        'cd ~/downloads'
+
+  abbr ccq       'cd ~/cirtiq'
+  abbr ccp       'cd ~/cirtiq/platform'
+  abbr ccj       'cd ~/cirtiq/jake'
+  abbr cce       'cd ~/cirtiq/extraction'
+  abbr ccs       'cd ~/cirtiq/scenario'
+  abbr ccg       'cd ~/cirtiq/gcp'
+  abbr ccm       'cd ~/cirtiq/mlga'
+  abbr cck       'cd ~/cirtiq/cks'
 
   #==============================================================================
   # LSD
