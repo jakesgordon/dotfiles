@@ -69,6 +69,7 @@ if status is-interactive
   abbr tt        'cd ~/iks/terminology'
   abbr dl        'cd ~/downloads'
 
+  abbr c         'cd ~/cirtiq/platform'
   abbr ccq       'cd ~/cirtiq'
   abbr ccp       'cd ~/cirtiq/platform'
   abbr ccj       'cd ~/cirtiq/jake'
