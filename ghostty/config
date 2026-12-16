@@ -10,7 +10,6 @@
 # Not all config options can be reloaded while running; some only
 # apply to new windows and others may require a full restart to take effect.
 
-command=fish
 font-family=JetBrainsMono Nerd Font
 font-size=13
 theme=iTerm2 Solarized Dark

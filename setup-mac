@@ -1,0 +1,58 @@
+#!/bin/bash
+
+# brew install fish
+# brew install neovim
+# brew install fzf
+# brew install ripgrep
+# brew install btop
+# brew install font-jetbrains-mono-nerd-font
+# brew install asdf
+# brew install tree-sitter-cli
+# brew install openssl@3 readline sqlite3 xz zlib ncurses libyaml gmp
+# brew install postgresql@18
+# brew services start postgresql@18
+# brew install valkey
+# brew services start valkey
+# asdf plugin add ...
+# asdf install
+
+REALPATH=$(realpath $0)
+DOTFILES=$(dirname $REALPATH)
+
+SSH=$HOME/.ssh
+BACKUP=$HOME/.backup
+CONFIG=$HOME/.config
+
+mkdir -p $SSH
+mkdir -p $BACKUP
+mkdir -p $CONFIG
+
+rm -rf $SSH/config
+rm -rf $HOME/.bashrc
+rm -rf $HOME/.gitconfig
+rm -rf $HOME/.gitignore
+rm -rf $HOME/.irbrc
+rm -rf $HOME/.ripgreprc
+rm -rf $HOME/.htoprc
+rm -rf $HOME/.tool-versions
+rm -rf $CONFIG/nvim
+rm -rf $CONFIG/fish
+rm -rf $CONFIG/ghostty
+rm -rf $CONFIG/lsd
+rm -rf $CONFIG/ncdu
+rm -rf $CONFIG/environment.d
+
+ln -s $DOTFILES/ssh/config                 $SSH/config
+ln -s $DOTFILES/bashrc                     $HOME/.bashrc
+ln -s $DOTFILES/gitconfig                  $HOME/.gitconfig
+ln -s $DOTFILES/gitignore                  $HOME/.gitignore
+ln -s $DOTFILES/irbrc                      $HOME/.irbrc
+ln -s $DOTFILES/ripgreprc                  $HOME/.ripgreprc
+ln -s $DOTFILES/htoprc                     $HOME/.htoprc
+ln -s $DOTFILES/tool-versions              $HOME/.tool-versions
+ln -s $DOTFILES/nvim                       $CONFIG/nvim
+ln -s $DOTFILES/fish                       $CONFIG/fish
+ln -s $DOTFILES/ghostty                    $CONFIG/ghostty
+ln -s $DOTFILES/lsd                        $CONFIG/lsd
+ln -s $DOTFILES/ncdu                       $CONFIG/ncdu
+ln -s $DOTFILES/environment.d              $CONFIG/environment.d

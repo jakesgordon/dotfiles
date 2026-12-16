@@ -23,8 +23,8 @@
 [gpg]
 	format = ssh
 [user]
-	signingkey = /home/jake/.ssh/jake.pub
+	signingkey = ~/.ssh/jake.pub
 [commit]
 	gpgsign = true
 [gpg "ssh"]
-	allowedSignersFile = /home/jake/.ssh/allowed_signers
+	allowedSignersFile = ~/.ssh/allowed_signers
